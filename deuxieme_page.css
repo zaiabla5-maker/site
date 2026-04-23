@@ -1,0 +1,57 @@
+body {
+background-color: white;
+margin: 0;
+}
+
+header h1 {
+text-align: center;
+background-color: black;
+color: red;
+margin: 10px;
+padding: 40;
+}
+
+table {
+width: 50%;
+margin: 30px auto;
+border-collapse:collapse;
+background-color: white;
+}
+th {
+background-color: black ;
+border: 2px solid black ;
+color: white;
+front-size:22px;
+texte-align: center;
+padding: 15px;
+}
+
+td {
+padding: 20px;
+border: 1px solid black;
+vertical-align: top;
+text-align: center;
+}
+
+ul {
+padding:0;
+list-style-position: inside;
+}
+
+li {
+margin-bottom: 10px;
+}
+.fond {
+position: fixed;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+object-fit: cover;
+z-index: -1;
+}
+
+
+
+
+
